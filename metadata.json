@@ -1,0 +1,5 @@
+{
+  "name": "TransLoka",
+  "description": "A low-code style translation app for Sarawak languages to Tamil, featuring voice playback, phrasebook, and offline capabilities.",
+  "requestFramePermissions": []
+}
